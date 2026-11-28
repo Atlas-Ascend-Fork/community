@@ -71,6 +71,9 @@ repositories:
     - gitcode_id: tang-lei01
       name: 汤磊
       email: tanglei1@huawei.com
+    - gitcode_id: liubo75
+      name: 刘波
+      email: liubo75@huawei.com
   - path:
     - cmake
     - scripts
