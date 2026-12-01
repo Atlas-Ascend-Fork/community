@@ -25,8 +25,10 @@ repositories:
     - gitcode_id: nice_123
   - path:
     - cann_local_lm/converter
+    - cann_local_lm/models
     committers:
     - gitcode_id: zhouxiangyan
+    - gitcode_id: u011317173
   - path:
     - cann_local_lm/engine
     committers:
