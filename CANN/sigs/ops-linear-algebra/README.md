@@ -48,6 +48,7 @@
 - 尹祺然 [@nino888](https://gitcode.com/nino888), *yinqiran1@huawei.com*
 - 唐超 [@chaotang233](https://gitcode.com/chaotang233), *tangchao47@hisilicon.com*
 - 徐天泽 [@xutianze](https://gitcode.com/xutianze), *xutianze2@huawei.com*
+- 范照云 [@fanzhaoyun001](https://gitcode.com/fanzhaoyun001), *fanzhaoyun1@hisilicon.com*
 
 # SIG订阅
 
