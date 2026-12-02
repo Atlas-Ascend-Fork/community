@@ -19,11 +19,6 @@ repositories:
   - gitcode_id: w00934874
   entry_configs:
   - path:
-    - plugins-community/ascendc-port-orchestrator
-    committers:
-    - gitcode_id: junming222
-    - gitcode_id: jon_jin
-  - path:
     - ops/ascendc-cross-gen-migration
     committers:
     - gitcode_id: junming222
@@ -46,12 +41,13 @@ repositories:
     committers:
     - gitcode_id: cann_wangyq
   - path:
-    - plugins-community/autoresearch
-    committers:
-    - gitcode_id: xchang1121
-    - gitcode_id: jon_jin
-  - path:
-    - plugins-community/catlass-dsl-generator
+    - community/ops/catlass-python-bench
+    - community/ops/catlass-python-design
+    - community/ops/catlass-python-develop
+    - community/ops/catlass-python-knowledge
+    - community/ops/catlass-python-knowledge-upgrade
+    - community/ops/catlass-python-optimize
+    - community/ops/catlass-python-workflow
     - ops/catlass-op-design
     - ops/catlass-op-develop
     - ops/catlass-op-perf-tune
@@ -84,11 +80,10 @@ repositories:
     - community/model/model-recommend-ascend-env-baseline
     - community/model/model-recommend-baseline-run
     - community/model/model-recommend-core-limit-stress
-    - community/model/model-recommend-custom-op-development
-    - community/model/model-recommend-flash-attention-fusion
-    - community/model/model-recommend-fusion-operator-adaptation
+    - community/model/model-recommend-custom-op-dev
+    - community/model/model-recommend-fusion-pass-dev
+    - community/model/model-recommend-plugin-dev
     - community/model/model-recommend-ge-graph-optimization
-    - community/model/model-recommend-kernel-generation
     - community/model/model-recommend-memory-access-optimize
     - community/model/model-recommend-optimization-loop
     - community/model/model-recommend-precision-comparison
@@ -225,6 +220,11 @@ repositories:
     - plugins-community/ascendc-port-orchestrator
     committers:
     - gitcode_id: junming222
+    - gitcode_id: jon_jin
+  - path:
+    - plugins-community/autoresearch
+    committers:
+    - gitcode_id: xchang1121
     - gitcode_id: jon_jin
   - path:
     - harness
