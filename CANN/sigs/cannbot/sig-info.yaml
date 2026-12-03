@@ -347,3 +347,8 @@ repositories:
     committers:
     - gitcode_id: yangziqi_007
     - gitcode_id: qq_41667743
+- repo:
+  - cann/cannbot-corpus
+  committers:
+  - gitcode_id: luzx66
+  - gitcode_id: cyy010617
