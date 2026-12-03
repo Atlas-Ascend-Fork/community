@@ -53,8 +53,8 @@ repositories:
     - ops/catlass-op-perf-tune
     committers:
     - gitcode_id: longjihui
-    - gitcode_id: DaiHuina1
     - gitcode_id: rxtfeng
+    - gitcode_id: chenxingyu18
   - path:
     - ops/catlass-cpp-design
     - ops/catlass-cpp-develop
@@ -253,7 +253,7 @@ repositories:
     committers:
     - gitcode_id: longjihui
     - gitcode_id: chenxingyu18
-    - gitcode_id: DaiHuina1
+    - gitcode_id: rxtfeng
   - path:
     - plugins-official/ops-perf-optimize
     committers:
