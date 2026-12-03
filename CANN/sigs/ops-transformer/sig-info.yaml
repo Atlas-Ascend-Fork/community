@@ -511,3 +511,8 @@ repositories:
     - gitcode_id: zhouwenfang
     - gitcode_id: wuyao51511
     - gitcode_id: claire8090
+- repo:
+  - cann/ops-megakernel
+  committers:
+  - gitcode_id: Allan_Yu
+  - gitcode_id: yangyang016
