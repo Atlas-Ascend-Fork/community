@@ -357,3 +357,17 @@ repositories:
   - gitcode_id: charon_999
   - gitcode_id: "2302_77203983"
   - gitcode_id: m0_73716578
+
+- repo:
+  - cann/asc-vscode
+  committers:
+  - gitcode_id: mlh0101
+  - gitcode_id: wk0911
+  - gitcode_id: nikitinas
+  - gitcode_id: bai_heng
+  contributors:
+  - gitcode_id: qq_35826674
+  - gitcode_id: yeswolf
+  - gitcode_id: ljtyzx
+  - gitcode_id: SuKun
+  - gitcode_id: amindover
