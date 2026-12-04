@@ -10,13 +10,6 @@ repositories:
   - gitcode_id: benwallace52
   - gitcode_id: hanrui22
   - gitcode_id: dengguojie
-  - gitcode_id: rxtfeng
-  - gitcode_id: wangzheng97
-  - gitcode_id: pingchuantang
-  - gitcode_id: xutianze
-  - gitcode_id: zihengwang2
-  - gitcode_id: hedi0515
-  - gitcode_id: w00934874
   entry_configs:
   - path:
     - ops/ascendc-cross-gen-migration
@@ -40,6 +33,7 @@ repositories:
     - communication/hccl-test-tool-hvm
     committers:
     - gitcode_id: cann_wangyq
+    - gitcode_id: jon_jin
   - path:
     - community/ops/catlass-python-bench
     - community/ops/catlass-python-design
@@ -70,6 +64,11 @@ repositories:
     - ops/triton-op-designer
     - ops/triton-op-coding
     - ops/triton-op-verifier
+    - ops/triton-latency-optimizer
+    - ops/triton-mfu-analyzer
+    - ops/triton-precision-debug
+    - ops/triton-simulator-optimizer
+    - ops/triton-task-extractor
     committers:
     - gitcode_id: guomc9
     - gitcode_id: chenxingyu18
@@ -89,6 +88,7 @@ repositories:
     - community/model/model-recommend-precision-comparison
     - community/model/model-recommend-regression-baseline-mgmt
     - community/model/model-recommend-runtime-debug
+    - community/model/model-recommend-delegate-graph-surgery
     committers:
     - gitcode_id: fanzhaoyun001
     - gitcode_id: zihengwang2
@@ -143,6 +143,80 @@ repositories:
     committers:
     - gitcode_id: gitcode-chenjiao
     - gitcode_id: ai_xin
+  - path:
+    - ops/ascendc-crash-debug
+    - ops/ascendc-precision-debug
+    - ops/ascendc-runtime-debug
+    committers:
+    - gitcode_id: dengguojie
+    - gitcode_id: jon_jin
+  - path:
+    - ops/ascendc-perf-optimize
+    - ops/ascendc-performance-best-practices
+    - ops/ops-theoretical-performance-estimation
+    - ops/ops-profiling
+    committers:
+    - gitcode_id: hanrui22
+    - gitcode_id: jon_jin
+  - path:
+    - ops/tilelang-api-best-practices
+    - ops/tilelang-env-check
+    - ops/tilelang-op-design
+    - ops/tilelang-op-develop
+    - ops/tilelang-op-profiling
+    - ops/tilelang-op-test-design
+    - ops/tilelang-perf-optimization
+    - ops/tilelang-performance-best-practices
+    - ops/tilelang-programming-model-guide
+    - ops/tilelang-review
+    - ops/tilelang-submodule-pull
+    committers:
+    - gitcode_id: hedi0515
+    - gitcode_id: jon_jin
+  - path:
+    - infra/gitcode-issue-gen
+    - infra/gitcode-issue-handler
+    - infra/gitcode-pr-handler
+    - infra/gitcode-toolkit
+    committers:
+    - gitcode_id: pingchuantang
+    - gitcode_id: xutianze
+  - path:
+    - ops/pypto-api-explore
+    - ops/pypto-docs-search
+    - ops/pypto-general-debug
+    - ops/pypto-golden-generate
+    - ops/pypto-intent-understand
+    - ops/pypto-memory-template
+    - ops/pypto-op-design
+    - ops/pypto-op-develop
+    - ops/pypto-op-knowledge
+    - ops/pypto-op-perf-panko-manual
+    - ops/pypto-op-perf-tune
+    - ops/pypto-op-plan
+    - ops/pypto-op-review
+    - ops/pypto-op-verify
+    - ops/pypto-orchestration-manual
+    - ops/pypto-precision-compare
+    - ops/pypto-precision-debug
+    committers:
+    - gitcode_id: wangzheng97
+    - gitcode_id: ddddwe
+  - path:
+    - ops/ascendc-direct-invoke-template
+    - ops/ascendc-direct-invoke-to-registry-invoke
+    - ops/ascendc-registry-invoke-template
+    - ops/ascendc-registry-invoke-to-direct-invoke
+    - ops/samples
+    - plugins-official/ops-registry-invoke
+    committers:
+    - gitcode_id: zhangzijie
+    - gitcode_id: pingchuantang
+  - path:
+    - model
+    committers:
+    - gitcode_id: zihengwang2
+    - gitcode_id: jon_jin
   - path:
     - docs/changelog.d
     committers:
@@ -205,16 +279,6 @@ repositories:
   committers:
   - gitcode_id: songkai111
   - gitcode_id: qq_37913898
-  - gitcode_id: benwallace52
-  - gitcode_id: hanrui22
-  - gitcode_id: dengguojie
-  - gitcode_id: rxtfeng
-  - gitcode_id: wangzheng97
-  - gitcode_id: pingchuantang
-  - gitcode_id: xutianze
-  - gitcode_id: zihengwang2
-  - gitcode_id: hedi0515
-  - gitcode_id: w00934874
   entry_configs:
   - path:
     - plugins-community/ascendc-port-orchestrator
@@ -284,6 +348,27 @@ repositories:
     - plugins-community/collaborative-agent-kernel-evolution
     committers:
     - gitcode_id: gcw_P2Mh5H1S
+    - gitcode_id: jon_jin
+  - path:
+    - plugins-official/tilelang-op-orchestrator
+    committers:
+    - gitcode_id: hedi0515
+    - gitcode_id: jon_jin
+  - path:
+    - plugins-official/pypto-op-orchestrator
+    committers:
+    - gitcode_id: wangzheng97
+    - gitcode_id: ddddwe
+  - path:
+    - plugins-official/ops-direct-invoke
+    committers:
+    - gitcode_id: xutianze
+    - gitcode_id: pingchuantang
+  - path:
+    - plugins-community/model-train-precision-diagnose
+    - plugins-official/model-infer-optimize
+    committers:
+    - gitcode_id: zihengwang2
     - gitcode_id: jon_jin
   - path:
     - docs/changelog.d
