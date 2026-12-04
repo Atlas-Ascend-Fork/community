@@ -494,3 +494,12 @@ sigs:
         name: 李建辉
         email: airbak.li@hisilicon.com
       - gitcode_id: x_t
+
+  - sig_name: AISHPerf
+    maintainers:
+      - gitcode_id: lllun_cat
+        name: 李论
+        email: lilun@caict.ac.cn
+      - gitcode_id: waltzlq
+        name: 李强
+        email: waltz.liqiang@huawei.com

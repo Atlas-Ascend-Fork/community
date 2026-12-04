@@ -1,0 +1,9 @@
+name: AISHPerf
+description: 面向基于CANN软件栈的大模型真实应用场景，建设统一、可复现、可比较的端到端推理Benchmark评测体系，围绕Chat、Reasoning、Agentic等场景统一评测数据集、测试负载、评测方法和评价指标，形成基准数据、性能榜单及评测分析报告，支撑CANN性能优化、新场景适配和产业应用。
+mailing_list: ""
+meeting_whiteboard_url: ""
+committers:
+- gitcode_id: wyhsummer
+- gitcode_id: veronica2345
+- gitcode_id: hongjun_nju
+repositories: []
