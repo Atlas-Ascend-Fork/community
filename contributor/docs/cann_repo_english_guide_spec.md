@@ -146,7 +146,7 @@ English | [简体中文](README.md)
 
 ### 2. 执行翻译
 
-基于[翻译skill](https://gitcode.com/cann/docs/blob/master/skills/translation_skill/README.md)进行翻译。翻译完成后，英文md会根据上述[目录结构](#目录结构)自动存放至对应位置。
+基于[翻译skill](https://atomgit.com/cann/cannbot-skills/tree/master/infra/docs-translation)进行翻译。翻译完成后，英文md会根据上述[目录结构](#目录结构)自动存放至对应位置。
 
 ### 3. 人工检查
 
