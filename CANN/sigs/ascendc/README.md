@@ -106,7 +106,7 @@ Ascend C总体逻辑架构图如下所示：
 - [基于pyasc的算子实现：以MatmulLeakyRelu算子为例，展示如何使用pyasc提供的Python编程接口实现Matmul+LeayRelu的算子](https://gitcode.com/cann/pyasc/tree/master/examples/05_matmul_leakyrelu/)
 
 ### 基于Tpipe和TQue的编程实现
-- [以Add算子为例，使用Tpipe的抽象模型进行算子开发，并通过TQue管理内存，实现高效的Add操作](https://gitcode.com/cann/asc-devkit/blob/master/examples/00_introduction/01_add/basic_api_tque_add/add.asc)
+- [以Add算子为例，使用Tpipe的抽象模型进行算子开发，并通过TQue管理内存，实现高效的Add操作](https://gitcode.com/cann/asc-devkit/blob/master/examples/01_simd_cpp_api/00_introduction/01_add/add_tpipe_tque/add_tpipe_tque.asc)
 
 ### 自定义算子开发系列
 - [算子Kernel直调极简编程实践](https://mp.weixin.qq.com/s/gxDwV-Q_xA8DkuJdbKvFzA)
