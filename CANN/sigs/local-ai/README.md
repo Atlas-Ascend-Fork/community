@@ -49,17 +49,24 @@
 ### 📝 SIG成员（Members）
 
 #### Maintainer列表
-- 江潇 [[@jxkongyue]](https://gitcode.com/jxkongyue), *jiangxiao2@huawei.com*
-- 刘鑫鑫 [[@LiuXinxin23]](https://gitcode.com/LiuXinxin23), *liuxinxin23@hisilicon.com*
-- 盛楠 [[@shengnan666]](https://gitcode.com/shengnan666), *titan.sheng@huawei.com*
-- 陆衡 [[@luhengh]](https://gitcode.com/luhengh), *luheng@huawei.com*
-- 李建辉 [[@airbak]](https://gitcode.com/airbak), *airbak.li@hisilicon.com*
+- 卢伟强[@u011317173], luweiqiang1@huawei.com
+- 杨阳[@yangyangcann], yangyang2@huawei.com
+- 盛楠 [@shengnan666],  titan.sheng@huawei.com
+- 陆衡 [@luhengh], luheng@huawei.com
+- 李建辉 [@airbak], airbak.li@hisilicon.com
+- 徐韬 [@x_t],  xutao@nwpu.edu.cn
 
 #### Committer列表
-- 童安平 [[@tonganping]](https://gitcode.com/tonganping), *tonganping@huawei.com*
-- 王洞明 [[@wdongming]](https://gitcode.com/wdongming), *wangdongming@huawei.com*
-- 王宇晨 [[@yuchen97]](https://gitcode.com/yuchen97), *wangyuchen38@huawei.com*
-- 赵瑞 [[@Rayz62]](https://gitcode.com/Rayz62), *zhaorui61@hisilicon.com*
-- 周祥燕 [[@zhouxiangyan]](https://gitcode.com/zhouxiangyan), *zhouxiangyan@huawei.com*
-- 燕江宝 [[@yanjiang-treasure]](https://gitcode.com/yanjiang-treasure), *yanjiangbao@hisilicon.com*
-- 吴巍 [[@dw11705]](https://gitcode.com/dw11705), *wuwei182@huawei.com*
+- 顾秀秀 [@guxiuxiu], guxiuxiu@huawei.com
+- 江潇 [@jxkongyue], jiangxiao2@huawei.com
+- 燕江宝 [@yanjiang-treasure], yanjiangbao@hisilicon.com
+- 王超群 [@wolflow666], wangchaoqun9@huawei.com
+- 刘鑫鑫 [@LiuXinxin23], liuxinxin23@hisilicon.com
+- 代家印 [@daijiayin], daijiayin@hisilicon.com
+- 焦同辉 [@nice_123], jiaotonghui1@hisilicon.com
+- 周祥燕 [@zhouxiangyan], zhouxiangyan@huawei.com
+- 赵瑞 [@Rayz62], zhaorui61@hisilicon.com
+- 马刚 [@mikumiku666], magang16@huawei.com
+- 王宇晨 [@yuchen97], wangyuchen38@huawei.com
+- 郭培安 [@guopeian], guopeian1@hisilicon.com
+- 叶龙剑 [@yelongjian], yelongjian1@huawei.com
