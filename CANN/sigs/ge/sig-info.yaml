@@ -187,3 +187,10 @@ repositories:
   - gitcode_id: zhanj
   - gitcode_id: guopeian
   - gitcode_id: Mexyy
+- repo:
+  - cann/cann-recipes-serving
+  committers:
+  - gitcode_id: KenChow
+  - gitcode_id: yuchen97
+  - gitcode_id: Mexyy
+  - gitcode_id: huanruizhi
