@@ -36,6 +36,7 @@ repositories:
     - gitcode_id: jon_jin
   - path:
     - community/ops/catlass-python-bench
+    - community/ops/catlass-python-code-review
     - community/ops/catlass-python-design
     - community/ops/catlass-python-develop
     - community/ops/catlass-python-knowledge
