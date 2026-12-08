@@ -27,6 +27,13 @@ repositories:
     committers:
     - gitcode_id: shengnan666
     - gitcode_id: wqtshg_wt
+  - path:
+    - docs
+    committers:
+    - gitcode_id: shengnan666
+    - gitcode_id: wqtshg_wt
+    - gitcode_id: sophia1213
+
 - repo:
   - cann/triton-inference-server-ge-backend
   committers:
@@ -156,6 +163,13 @@ repositories:
     committers:
     - gitcode_id: shengnan666
     - gitcode_id: zhangfan_hanq
+  - path:
+    - docs
+    committers:
+    - gitcode_id: shengnan666
+    - gitcode_id: wqtshg_wt
+    - gitcode_id: sophia1213
+
 - repo:
   - cann/metadef
   committers:
@@ -178,6 +192,12 @@ repositories:
     committers:
     - gitcode_id: shengnan666
     - gitcode_id: wqtshg_wt
+  - path:
+    - docs
+    committers:
+    - gitcode_id: shengnan666
+    - gitcode_id: wqtshg_wt
+    - gitcode_id: sophia1213
 - repo:
   - cann/tensorflow
   committers:
