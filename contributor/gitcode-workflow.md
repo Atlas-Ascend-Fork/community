@@ -209,17 +209,15 @@ PR 提交后，请在评论中输入 "/compile" 触发门禁检查。检查时�
 
 ![gitcode-conflict](figures/gitcode-conflict.png)
 
-1. **切换到 master 分支并同步**：
+1. **获取上游最新提交**：
    ```bash
-   git checkout master
    git fetch upstream
-   git rebase upstream/master
    ```
 
-2. **切换回个人分支并变基**：
+2. **切换到个人分支并对上游分支变基**：
    ```bash
    git checkout yourbranch
-   git rebase master
+   git rebase upstream/master
    ```
 
 3. **解决冲突**：使用编辑器查看并解决所有冲突文件
