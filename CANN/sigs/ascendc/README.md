@@ -68,6 +68,14 @@ Ascend C总体逻辑架构图如下所示：
     - 朱梁英[@zhuliangying](https://gitcode.com/zhuliangying), *zhuliangying@huawei.com*
     - 傅珺[@fujun19](https://gitcode.com/fujun19), *fujun19@hisilicon.com*
 
+- ### AscVscode：https://gitcode.com/cann/asc-vscode
+  - #### 简介：Ascend C Toolkits插件，一款面向Ascend C算子开发的一站式VS Code插件。
+  - #### Committer 列表：
+    - 马立虎[@mlh0101](https://gitcode.com/mlh0101), *malihu@huawei.com*
+    - 汪凯[@wk0911](https://gitcode.com/wk0911), *wangkai134@huawei.com*
+    - Niktin Anatoly[@nikitinas](https://gitcode.com/zhuliangying), *nikitin.anatoly1@huawei.com*
+    - 柏恒[@bai_heng](https://gitcode.com/bai_heng), *baiheng5@huawei.com*
+
 # 项目路标
 
 - [Ascend C Development Roadmap (2026 Q2)](https://gitcode.com/cann/asc-devkit/issues/316)；
