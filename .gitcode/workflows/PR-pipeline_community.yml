@@ -43,7 +43,7 @@ stages:
         name: associate_pr_comment
         if: ${{ atomgit.event_name != 'workflow_dispatch' }}
         select: selected_by_default
-        runs-on: [ubuntu-latest, x64, small]
+        runs-on: ["self-hosted", "arch=x64", "spec=small"]
         steps:
           - name: associate-pr-comment
             uses: associate-pr-comment
@@ -66,7 +66,7 @@ stages:
     jobs:
       check_community:
         name: check_community
-        runs-on: [ubuntu-latest, x64, small]
+        runs-on: ["self-hosted", "arch=x64", "spec=small"]
         steps:
           - name: checkout
             uses: checkout
@@ -115,7 +115,7 @@ post:
   jobs:
     query_pipeline:
       if: ${{ always() && atomgit.event_name != 'workflow_dispatch' }}
-      runs-on: [ubuntu-latest, x64, small]
+      runs-on: ["self-hosted", "arch=x64", "spec=small"]
       steps:
         - name: query_pipeline
           id: query_pipeline
