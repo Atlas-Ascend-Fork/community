@@ -69,3 +69,11 @@ repositories:
   - gitcode_id: xuyujun
   - gitcode_id: yijie19
   entry_configs: []
+
+- repo:
+  - cann/cann-recipes-rec
+  committers:
+  - gitcode_id: t86l
+  - gitcode_id: u011801161
+  - gitcode_id: SeasonChu
+  entry_configs: []
