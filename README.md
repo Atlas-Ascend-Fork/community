@@ -58,6 +58,10 @@ CANN 社区基于 GitCode 的 Issue 管理功能，完整记录每个开发者 I
 
 参与 CANN 社区代码贡献时，提交 PR 前需完成开发环境准备，并仔细了解项目特定的开发规范和版权声明要求（如涉及开源代码片段引用，请参考[片段引用指导](contributor/third_party/snippet-reference-guideline.md)），确保您的贡献符合项目标准。具体操作步骤请参阅：[PR 操作指南](contributor/pull_request_operation.md)。
 
+#### 触发 CI 流水线门禁
+
+提交 PR 后，通过在 PR 评论区评论 `/compile` 触发 CI 门禁流水线。为保障 CI 资源公平使用，请遵守触发使用规范（失败根因未解决不重触发、批量验证提前报备等）；对影响正常开发者使用 CI 的行为，社区将依据 [CI 流水线门禁治理规范](contributor/ci-pipeline-governance.md)采取限制措施。
+
 ### 进阶贡献
 
 #### 新建 SIG / 成为核心贡献者
