@@ -120,6 +120,17 @@ repositories:
         email: yanzhenghang@huawei.com
 
     - path:
+      - AGENTS.md
+      - .agents
+      committers:
+      - gitcode_id: yanzhenghang
+        name: 严正行
+        email: yanzhenghang@huawei.com
+      - gitcode_id: yanyefeng
+        name: 颜业峰
+        email: yanyefeng@huawei.com
+
+    - path:
       - classify_rule.yaml
       - blacklist.txt
       committers:
@@ -333,6 +344,17 @@ repositories:
       - gitcode_id: yanzhenghang
         name: 严正行
         email: yanzhenghang@huawei.com
+
+    - path:
+      - AGENTS.md
+      - .agents
+      committers:
+      - gitcode_id: yanzhenghang
+        name: 严正行
+        email: yanzhenghang@huawei.com
+      - gitcode_id: yanyefeng
+        name: 颜业峰
+        email: yanyefeng@huawei.com
 
     - path:
       - src/coll_communicator_mgr/resource_mgr/local/my_rank/my_rank.h
