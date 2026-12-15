@@ -203,6 +203,8 @@ PR 提交后，请在评论中输入 "/compile" 触发门禁检查。检查时�
    git push -u origin myrevert
    ```
 
+> 按本节由开发者手动发起的回退 PR 与普通 PR 一样，评审通过后才能合入；由机器人发起的回退 PR 的评审规则，见 [PR 操作指南](pull_request_operation.md) 3.6 节。
+
 ### 9.2 处理提交冲突
 
 如果 PR 显示冲突标记，说明存在代码冲突需要解决：
