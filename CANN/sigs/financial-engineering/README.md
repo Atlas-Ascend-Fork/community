@@ -51,6 +51,8 @@ Financial Engineering SIG 建设两个核心仓库：fin-ops-lib（算子仓）�
 - 陈嘉远 [@danaodai2](https://gitcode.com/danaodai2), *chenjiayuan1077@163.com*
 - 程黎明 [@huatee](https://gitcode.com/huatee), *chengliming@huawei.com*
 - 付明亮 [@dongzihaotajiu](https://gitcode.com/dongzihaotajiu), *fumingliang1@huawei.com*
+- 郭炅 [@goodpeople233](https://gitcode.com/goodpeople233), *guojiong1@huawei.com*
+- 梁成辉 [@liangchenghui](https://gitcode.com/liangchenghui), *liangchenghui@huawei.com*
 
 ### Committer 列表
 
@@ -59,6 +61,8 @@ Financial Engineering SIG 建设两个核心仓库：fin-ops-lib（算子仓）�
 - 刘童 [@linjialq](https://gitcode.com/linjialq), *bjcrystal@126.com*
 - 周家申 [@flysun55](https://gitcode.com/flysun55), *flysun55@163.com*
 - 张兴 [@xingzhang8023](https://gitcode.com/xingzhang8023), *zhangxing8@huawei.com*
+- 王永俊 [@wangyongjun](https://gitcode.com/wangyongjun), *wangyongjun7@huawei.com*
+- 祝建伟 [@zhujianwei](https://gitcode.com/zhujianwei), *zhujianwei14@huawei.com*
 
 
 ## 社区运作

@@ -467,6 +467,12 @@ sigs:
       - gitcode_id: dongzihaotajiu
         name: 付明亮
         email: fumingliang1@huawei.com
+      - gitcode_id: goodpeople233
+        name: 郭炅
+        email: guojiong1@huawei.com
+      - gitcode_id: liangchenghui
+        name: 梁成辉
+        email: liangchenghui@huawei.com
 
   - sig_name: manufacturing
     maintainers:
