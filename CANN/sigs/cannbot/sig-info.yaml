@@ -297,6 +297,11 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: songkai111
   - path:
+    - harness/workflow-controller
+    committers:
+    - gitcode_id: chenyangwang2
+    - gitcode_id: zhou-qilong
+  - path:
     - plugins-official/ops-registry-invoke
     - plugins-official/ops-direct-invoke-flash
     committers:
@@ -401,6 +406,7 @@ repositories:
     - gitcode_id: fanzhaoyun001
     - gitcode_id: guomc9
     - gitcode_id: yangziqi_007
+    - gitcode_id: chenyangwang2
 - repo:
   - cann/cannbot-knowledge
   committers:
