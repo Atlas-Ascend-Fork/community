@@ -444,3 +444,8 @@ repositories:
   committers:
   - gitcode_id: luzx66
   - gitcode_id: cyy010617
+- repo:
+  - cann/cannbot-rsi
+  committers:
+  - gitcode_id: su-yueming
+  - gitcode_id: test_hw_gitcode_399
