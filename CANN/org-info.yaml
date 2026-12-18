@@ -127,6 +127,9 @@ sigs:
       - gitcode_id: QK_25415
         name: 朱志明
         email: zhuzhiming1@huawei.com
+      - gitcode_id: demoauguste
+        name: 张浩
+        email: zhanghao418@huawei.com
   - sig_name: recipes
     maintainers:
       - gitcode_id: zhangky_gitcode

@@ -107,3 +107,12 @@ repositories:
   - gitcode_id: chenhao-ma
     name: 马晨昊
     email: machenhao@cuhk.edu.cn
+- repo:
+  - cann/ops-equivariance
+  committers:
+  - gitcode_id: goodpeople233
+    name: 郭炅
+    email: guojiong1@huawei.com
+  - gitcode_id: zhujianwei
+    name: 祝建伟
+    email: zhujianwei14@huawei.com

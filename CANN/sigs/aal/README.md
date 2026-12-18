@@ -42,6 +42,7 @@
 - 杨东[@east_yang](https://gitcode.com/east_yang), *yangdong48@huawei.com*
 - 开腾[@kerten](https://gitcode.com/kerten), *kaiteng1@huawei.com*
 - 骆文[@luowen203_gg123](https://gitcode.com/luowen203_gg123), *luowen16@huawei.com*
+- 祝建伟[@zhujianwei](https://gitcode.com/zhujianwei), *zhujianwei14@huawei.com*
 
 # 优秀贡献者
 *欢迎大家积极贡献成为优秀贡献者*
@@ -83,6 +84,9 @@
 
 - mp-ops-opt（数学规划优化求解器仓，提供 LP/MIP/VRP 求解能力）
   - repository地址：[https://gitcode.com/cann/mp-ops-opt](https://gitcode.com/cann/mp-ops-opt)
+
+- ops-equivariance（等变算子仓，用于构建和加速等变神经网络及结构预测中的三角形模块）
+  - repository地址：[https://gitcode.com/cann/ops-equivariance](https://gitcode.com/cann/ops-equivariance)
 
 # 贡献指南
 - [贡献指南](CONTRIBUTING.md)
