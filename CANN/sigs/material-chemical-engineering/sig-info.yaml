@@ -10,21 +10,30 @@ repositories:
   - gitcode_id: magiclf0716
     name: 刘非
     email: liuf23357@gmail.com
+  - gitcode_id: xiachenyang
+    name: 夏晨阳
+    email: xiachenyang@honeycombtech.com
+  - gitcode_id: YFTian
+    name: 田玉峰
+    email: tianyufeng@honeycombtech.com
   - gitcode_id: haikuo
     name: 刘海东
     email: aliutec@163.com
+  - gitcode_id: gaofei06
+    name: 高菲
+    email: gaofei06@petrochina.com.cn
   - gitcode_id: gaozibo
     name: 高梓博
     email: gaozibo@petrochina.com.cn
   - gitcode_id: TokenDance
     name: 马博文
     email: iambowen.m@qq.com
-  - gitcode_id: huawei_liudalin
-    name: 刘达林
-    email: liudalin@huawei.com
-  - gitcode_id: zhaojun735
-    name: 赵俊
-    email: roomdream@qq.com
+  - gitcode_id: guanwenting
+    name: 关文婷
+    email: guanwenting@huawei.com
+  - gitcode_id: guoguanghao
+    name: 郭光浩
+    email: guoguanghao@huawei.com
   - gitcode_id: imSixSeven
     name: 郑柳琪
     email: 2557692481@qq.com

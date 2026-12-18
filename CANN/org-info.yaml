@@ -287,6 +287,9 @@ sigs:
       - gitcode_id: gaofei06
         name: 高菲
         email: gaofei06@petrochina.com.cn
+      - gitcode_id: xiaoqingzhu
+        name: 祝晓庆
+        email: qingxiaopig@163.com
   - sig_name: electrical-engineering
     maintainers:
       - gitcode_id: jason2025
