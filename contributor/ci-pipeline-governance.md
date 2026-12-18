@@ -1,6 +1,6 @@
 # CI 流水线门禁治理规范
 
-本规范定义 CANN 社区仓库 CI 流水线（GitCode Action 门禁）触发使用的治理措施，由 PMC 依据《[项目管理委员会治理章程](governance/pmc-governance.md)》制定，Infrastructure SIG 负责实施与维护。
+本规范定义 CANN 社区仓库 CI 流水线（GitCode Action 门禁）触发使用的治理措施，由 PMC 依据《[项目管理委员会治理章程](../governance/pmc-governance.md)》制定，Infrastructure SIG 负责实施与维护。
 
 ---
 
@@ -72,7 +72,7 @@
 
 ## 5. 相关文档
 
-- [PMC 治理章程](governance/pmc-governance.md)
+- [PMC 治理章程](../governance/pmc-governance.md)
 - [PR 操作指南](pull_request_operation.md)
 - 门禁技术实现：`cann/.gitcode` 仓 `actions/pre-pipeline`（含限制名单机制与权限校验）
 - 相关 issue：[cann/infrastructure#534](https://gitcode.com/cann/infrastructure/issues/534)（权限拒绝不翻转门禁标签）
