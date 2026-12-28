@@ -521,3 +521,17 @@ sigs:
       - gitcode_id: waltzlq
         name: 李强
         email: waltz.liqiang@huawei.com
+  - sig_name: os-for-cann
+    maintainers:
+      - gitcode_id: ut002958
+        name: 王磊
+        email: wangleic@uniontech.com
+      - gitcode_id: zxstty
+        name: 赵家麒
+        email: zhaojiaqi18@huawei.com
+      - gitcode_id: wandongdong
+        name: 万冬东
+        email: wandongdong1@huawei.com
+      - gitcode_id: jcj314
+        name: 江朝君
+        email: jiangchaojun42@huawei.com

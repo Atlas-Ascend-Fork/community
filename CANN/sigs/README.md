@@ -31,6 +31,7 @@ CANN社区由多个Special Interest Groups（SIGs）组成，每个SIG负责特�
 | [ops-linear-algebra](./ops-linear-algebra/README.md) | 算子线性代数领域相关的兴趣小组，负责线性代数基础算子能力建设与维护，如BLAS标准相关线性代数等算子。                                    |
 | [ops-nn](./ops-nn/README.md) | 神经网络相关算子研发兴趣小组，负责如矩阵乘、卷积、激活等神经网络常用算子。                                                  |
 | [ops-transformer](./ops-transformer/README.md) | 算子transformer领域相关的兴趣小组，负责transformer相关融合算子，如FlashAttention、MoE（Mixture of Experts）等算子。 |
+| [os-for-cann](./os-for-cann/README.md) | 面向多操作系统适配与集成的兴趣小组，联合操作系统社区与厂商推进 CANN 及配套驱动在 openEuler、Ubuntu 等发行版中的原生集成、适配验证与持续维护。 |
 | [oil-gas-engineering](./oil-gas-engineering/README.md) | 油气行业工程兴趣小组，围绕油气勘探、生产、炼化三大核心业务场景开展算子研发，持续补充并完善油气行业高性能计算算子库。                             |
 | [pto](./pto/README.md) | 面向AI加速器的高性能编程系统，包括PyPTO编程框架和PTO虚拟指令集，旨在简化算子Kernel开发流程，提供高性能计算执行能力。                     |
 | [QA](./QA/README.md) | QA（质量保障）项目团队对CANN社区发布软件进行测试，目标是不断提升CANN社区的发布质量和社区测试能力。                                 |

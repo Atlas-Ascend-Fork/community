@@ -1,0 +1,34 @@
+name: os-for-cann
+description: 面向多操作系统适配与集成的兴趣小组，联合操作系统社区与厂商推进 CANN 及配套驱动在 openEuler、Ubuntu 等操作系统发行版中的原生集成、适配验证与持续维护。
+mailing_list: os-for-cann@cann.osinfra.cn
+meeting_whiteboard_url: https://etherpad-cann.meeting.osinfra.cn/p/sig-os-for-cann
+
+committers:
+- gitcode_id: yuqixu
+  name: 徐宇琦
+  email: xuyuqi8@huawei.com
+- gitcode_id: meng_zhaohui
+  name: 孟昭慧
+  email: mengzhaohui3@huawei.com
+- gitcode_id: zqw_yanming
+  name: 鄢明
+  email: yanming8@huawei.com
+- gitcode_id: deepin1
+  name: 任紫东
+  email: renzidong@uniontech.com
+- gitcode_id: xiangyuanhong08
+  name: 相元红
+  email: xiangyuanhong@uniontech.com
+- gitcode_id: orangeji11
+  name: 季宗耀
+  email: jizongyao@uniontech.com
+- gitcode_id: ljtian
+  name: 田利军
+  email: tianlijun@uniontech.com
+- gitcode_id: wangzhoufei
+  name: 王周飞
+  email: wangzhoufei@uniontech.com
+
+repositories:
+- repo:
+  - cann/os-for-cann
