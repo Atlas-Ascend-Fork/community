@@ -448,6 +448,11 @@ repositories:
   - gitcode_id: bianque
   entry_configs:
   - path:
+    - knowledge/common
+    committers:
+    - gitcode_id: bianque
+    - gitcode_id: Lycheeeee
+  - path:
     - knowledge/ops/ascendc
     committers:
     - gitcode_id: Lycheeeee
