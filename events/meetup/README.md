@@ -86,6 +86,9 @@
 ## CANN Insight系列直播
 | 时间 | 直播主题 | 归属SIG |材料归档地址 | 直播回放地址 |
 |--------|------|------|------|------|
+| 20261218 | openPangu-GenRec-Infer: 昇腾950亲和的生成式推荐推理实践 | - | [链接](./slides/950/20261218) | [链接](https://www.bilibili.com/video/BV1D6UezXEqT) |
+| 20261217 | openPangu昇腾算子性能优化实践 | - | [链接](./slides/950/20261217) | [链接](https://www.bilibili.com/video/BV1Qtmdz7EUY) |
+| 20261215 | SuperKernel大模型推理 Decode算子融合技术，助力推理性能加速 | sig-ge | [链接](./slides/sig-ge/20261215) | [链接](https://www.bilibili.com/video/BV1cbUKzbEKB) |
 | 20261127 | openPangu基于昇腾950超节点低精训推实践——训练算子+低精推理专题 | - | [链接](./slides/950/20261127) | [链接](https://www.bilibili.com/video/BV1Dy1SzsEEL) |
 | 20261125 | openPangu基于昇腾950超节点低精训推实践--技术总览+低精训练专题 | - | [链接](./slides/950/20261125) | [链接](https://www.bilibili.com/video/BV1Z7yUzcEii) |
 | 20261110 | DeepSeek-V4.1-Flash MegaKernel + CANNBot-DSL 实践：大模型推理如何突破性能瓶颈 | sig-cannbot | [链接](./slides/sig-cannbot/20261110) | [链接](https://www.bilibili.com/video/BV1nHW36cEyq) |
