@@ -86,6 +86,9 @@
 ## CANN Insight系列直播
 | 时间 | 直播主题 | 归属SIG |材料归档地址 | 直播回放地址 |
 |--------|------|------|------|------|
+| 20261224 | openPangu基于昇腾A3系列产品长序列与多模态训练的性能优化 | - | [链接](./slides/openPangu/20261224) | [链接](https://www.bilibili.com/video/BV1e2Sxz6Ess) |
+| 20261223 | openPangu基于昇腾A3系列产品的高性能推理实践 | - | [链接](./slides/openPangu/20261223) | [链接](https://www.bilibili.com/video/BV1owU9znEmg) |
+| 20261222 | PyAsc大模型高性能推理一Qwen4首日单卡950PR实现888Tokens | sig-ascendc | [链接](./slides/sig-ascendc/20261222) | [链接](https://www.bilibili.com/video/BV1KWUkzqELG) |
 | 20261218 | openPangu-GenRec-Infer: 昇腾950亲和的生成式推荐推理实践 | - | [链接](./slides/950/20261218) | [链接](https://www.bilibili.com/video/BV1D6UezXEqT) |
 | 20261217 | openPangu昇腾算子性能优化实践 | - | [链接](./slides/950/20261217) | [链接](https://www.bilibili.com/video/BV1Qtmdz7EUY) |
 | 20261215 | SuperKernel大模型推理 Decode算子融合技术，助力推理性能加速 | sig-ge | [链接](./slides/sig-ge/20261215) | [链接](https://www.bilibili.com/video/BV1cbUKzbEKB) |
@@ -169,6 +172,7 @@
 ## CANN 竞赛活动
 | 时间 | 直播主题 | 归属SIG | 材料归档地址 | 直播回放地址 |
 |--------|------|------|------|------|
+| 20261225 | CANN算子天梯赛 新领域算子赛题大解析 | - | [链接](./slides/cann-learning-hub/20261225) | [链接](https://www.bilibili.com/video/BV1cWSgz3Eah) |
 | 20261126 | CANN挑战赛 CANNBot使用指南解读 | - | [链接](./slides/cann-learning-hub/20261126) | [链接](https://www.bilibili.com/video/BV16GyUzeEbK) |
 | 20261120 | CANN挑战赛全国总决赛赛题解析 | - | [链接](./slides/cann-learning-hub/20261120) | [链接](https://www.bilibili.com/video/BV1eEyWzWEQj) |
 | 20261030 | CANN挑战赛 决赛赛题解析（杭厦、上合） | - | [链接](./slides/cann-learning-hub/20261030) | [链接](https://www.bilibili.com/video/BV159xe6sETx) |
