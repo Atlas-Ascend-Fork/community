@@ -453,6 +453,9 @@ sigs:
     - gitcode_id: gcw_8EkgHHri
       name: 张君宇
       email: larmelave@sina.com
+    - gitcode_id: Splendid2025
+      name: 张玉橙
+      email: zhangyucheng23@huawei.com
   - sig_name: multimodal-ai
     maintainers:
       - gitcode_id: gcw_9tG1ncgm

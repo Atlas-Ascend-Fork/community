@@ -30,6 +30,7 @@ Biomolecule Computing SIG（生物分子计算 SIG）是面向生命科学领域
 - 周凡珂 [@huawei_zhoufanke](https://gitcode.com/huawei_zhoufanke), fancochou@foxmail.com
 - 颜亚文 [@yanyawen](https://gitcode.com/yanyawen), yanyawen@huawei.com
 - 张君宇 [@gcw_8EkgHHri](https://gitcode.com/gcw_8EkgHHri), larmelave@sina.com
+- 张玉橙 [@Splendid2025](https://gitcode.com/Splendid2025), zhangyucheng23@huawei.com
 ### Committer列表
 - 李政毅 [@cpl_zy](https://gitcode.com/cpl_zy), yy11code@163.com
 - 李建成 [@LJC_ok](https://gitcode.com/LJC_ok), 468869881@qq.com
