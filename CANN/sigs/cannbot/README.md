@@ -60,6 +60,7 @@ SIG 更多介绍请通过 [CANNBot](https://gitcode.com/cann/cannbot-skills) 代
 - 郭铭策 [@guomc9](https://gitcode.com/guomc9)
 - 杨子奇 [@yangziqi_007](https://gitcode.com/yangziqi_007)
 - 唐彪 [@tangbiao18](https://gitcode.com/tangbiao18), *tangbiao18@huawei.com*
+- 田亚樟 [@tianyazhang](https://gitcode.com/tianyazhang), *istianyz@163.com*
 
 **cann/cannbot**
 - 宋恺 [@songkai111](https://gitcode.com/songkai111)
@@ -94,6 +95,7 @@ SIG 更多介绍请通过 [CANNBot](https://gitcode.com/cann/cannbot-skills) 代
 - 温中镇 [@gcw_jgaxEIUq](https://gitcode.com/gcw_jgaxEIUq), *wenzhongzhen3@huawei.com*
 - 唐彪 [@tangbiao18](https://gitcode.com/tangbiao18), *tangbiao18@huawei.com*
 - 戴振韬 [@dai-zhentao](https://gitcode.com/dai-zhentao), *daizhentao1@hisilicon.com*
+- 田亚樟 [@tianyazhang](https://gitcode.com/tianyazhang), *istianyz@163.com*
 
 **cann/cann-bench**
 - 苏跃明 [@su-yueming](https://gitcode.com/su-yueming), *suyueming@huawei.com*

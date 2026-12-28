@@ -72,7 +72,7 @@ repositories:
     - ops/triton-task-extractor
     committers:
     - gitcode_id: guomc9
-    - gitcode_id: chenxingyu18
+    - gitcode_id: tianyazhang
     - gitcode_id: tangbiao18
   - path:
     - community/model/model-recommend-adaptation
@@ -250,6 +250,7 @@ repositories:
     - gitcode_id: yangziqi_007
     - gitcode_id: chenxingyu18
     - gitcode_id: tangbiao18
+    - gitcode_id: tianyazhang
 - repo:
   - cann/cann-bench
   committers:
@@ -297,6 +298,11 @@ repositories:
     - plugins-community/autoresearch
     committers:
     - gitcode_id: xchang1121
+    - gitcode_id: tianyazhang
+  - path:
+    - plugins-community/triton-auto-evolve
+    committers:
+    - gitcode_id: tianyazhang
     - gitcode_id: jon_jin
   - path:
     - plugins-community/tilelang2ascendc-ops-generator
@@ -354,7 +360,7 @@ repositories:
   - path:
     - plugins-official/triton-op-generator
     committers:
-    - gitcode_id: chenxingyu18
+    - gitcode_id: tianyazhang
     - gitcode_id: tangbiao18
     - gitcode_id: w00934874
   - path:
@@ -428,6 +434,7 @@ repositories:
     - gitcode_id: gcw_jgaxEIUq
     - gitcode_id: tangbiao18
     - gitcode_id: dai-zhentao
+    - gitcode_id: tianyazhang
 - repo:
   - cann/cannbot-knowledge
   committers:
