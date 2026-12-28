@@ -37,6 +37,7 @@ repositories:
   - gitcode_id: chenma
   - gitcode_id: chenkunjie0506
   - gitcode_id: pengcheng1024
+  - gitcode_id: ApeiriaNode_Booker
   entry_configs:
   - path:
     - cmake
