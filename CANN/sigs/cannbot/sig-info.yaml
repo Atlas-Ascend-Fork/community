@@ -284,6 +284,11 @@ repositories:
   - gitcode_id: qq_37913898
   entry_configs:
   - path:
+    - plugins-community/ascend-mega-kernel-orchestrator
+    committers:
+    - gitcode_id: dai-zhentao
+    - gitcode_id: jon_jin
+  - path:
     - plugins-community/ascendc-port-orchestrator
     committers:
     - gitcode_id: junming222
@@ -422,6 +427,7 @@ repositories:
     - gitcode_id: Liziqi77
     - gitcode_id: gcw_jgaxEIUq
     - gitcode_id: tangbiao18
+    - gitcode_id: dai-zhentao
 - repo:
   - cann/cannbot-knowledge
   committers:

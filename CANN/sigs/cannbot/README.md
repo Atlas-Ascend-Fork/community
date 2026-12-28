@@ -93,6 +93,7 @@ SIG 更多介绍请通过 [CANNBot](https://gitcode.com/cann/cannbot-skills) 代
 - 李子琦 [@Liziqi77](https://gitcode.com/Liziqi77), *liziqi_ing@163.com*
 - 温中镇 [@gcw_jgaxEIUq](https://gitcode.com/gcw_jgaxEIUq), *wenzhongzhen3@huawei.com*
 - 唐彪 [@tangbiao18](https://gitcode.com/tangbiao18), *tangbiao18@huawei.com*
+- 戴振韬 [@dai-zhentao](https://gitcode.com/dai-zhentao), *daizhentao1@hisilicon.com*
 
 **cann/cann-bench**
 - 苏跃明 [@su-yueming](https://gitcode.com/su-yueming), *suyueming@huawei.com*
