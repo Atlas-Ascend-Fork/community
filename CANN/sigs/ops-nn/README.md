@@ -99,6 +99,7 @@ ops-nn SIG是神经网络相关算子研发兴趣小组，负责如矩阵乘、�
 - 陈煜宁[@yolic](https://gitcode.com/yolic), *chenyuning1@huawei.com*
 - 王玉梅[@wym_666](https://gitcode.com/wym_666), *wangyumei11@huawei.com*
 - 杨子奇[@yangziqi_007](https://gitcode.com/yangziqi_007), *yangziqi4@huawei.com*
+- 方梓阳[@bartonfang](https://gitcode.com/bartonfang), *fangziyang1@huawei.com*
 
 ### 细分领域：
 ### foreach、activation、norm committer列表：
@@ -115,6 +116,7 @@ ops-nn SIG是神经网络相关算子研发兴趣小组，负责如矩阵乘、�
 - 陈展熹[@yourealize](https://gitcode.com/yourealize), *chenzhanxi1@huawei.com*
 - 上官秦南[@u010470851](https://gitcode.com/u010470851), *shangguanqinnan@huawei.com*
 - 杨东[@east_yang](https://gitcode.com/east_yang), *yangdong48@huawei.com*
+- 方梓阳[@bartonfang](https://gitcode.com/bartonfang), *fangziyang1@huawei.com*
 
 ### quant committer列表：
 - 查建青[@zhajianqing123](https://gitcode.com/zhajianqing123), *zhajianqing@huawei.com*
@@ -149,6 +151,7 @@ ops-nn SIG是神经网络相关算子研发兴趣小组，负责如矩阵乘、�
 - 陈展熹[@yourealize](https://gitcode.com/yourealize), *chenzhanxi1@huawei.com*
 - 上官秦南[@u010470851](https://gitcode.com/u010470851), *shangguanqinnan@huawei.com*
 - 杨子奇[@yangziqi_007](https://gitcode.com/yangziqi_007), *yangziqi4@huawei.com*
+- 方梓阳[@bartonfang](https://gitcode.com/bartonfang), *fangziyang1@huawei.com*
 
 ### vfusion、loss、optim committer列表：
 - 於欣洁[@yu-xinjie62](https://gitcode.com/yu-xinjie62), *yuxinjie1@huawei.com*
