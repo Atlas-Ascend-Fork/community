@@ -90,6 +90,14 @@ SPDX-License-Identifier: <SPDX-ID>
 ### 3.3 提交 Pull Request
 - 代码验证通过后，提交 PR 到目标项目；
 - 参照[社区评论命令](https://gitcode.com/cann/infrastructure/blob/master/docs/robot/robot%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)触发门禁测试
+- **遵循 PR 提交规范**：
+  - **1 个 PR 解决 1 个问题**：提交前先搜索已有 Issue / PR 避免重复；PR 建议关联 Issue（如 `fixes #<issue号>`），按模板完整填写背景、改动、类型、测试与检查清单，不得留空模板；
+  - **标题与提交信息**：建议采用 Conventional Commits 风格 `<type>(<scope>): <简要说明>`（如 `fix(ops-nn): 修复 xxx`）；合入前按仓库默认方式 squash 为单一有效提交；禁止保留无信息量提交；
+  - **本地验证**：提交前按仓库 README / AGENTS.md / pre-commit / UT / ST 指引完成验证并在描述中给出结果，不把 CI 当调试工具；
+  - **提交数量与 SIG 决策**：不设社区统一 PR 数量上限，是否限制单仓开启中 PR 数量/提交节奏由**各 SIG 内部决策**——先在 SIG 内评估并形成 SIG 决策纪要，再由 SIG 统一到 [cann/infrastructure](https://gitcode.com/cann/infrastructure/issues) 提交 issue 申请（附 SIG 决策纪要、仓库范围与拟执行规则），经 PMC / Infrastructure SIG 确认后由仓库管理员落地（示例见 [cann/infrastructure#680](https://gitcode.com/cann/infrastructure/issues/680) 中 AAL SIG 的规则）；
+  - **防滥用**：禁止通过脚本 / AI Agent 批量创建重复、空泛或低信息量 Issue / PR，禁止反复触发 CI 占用资源（见[CI 流水线门禁治理规范](ci-pipeline-governance.md)）；
+  - **AI 参与声明**：使用 AI 工具 / Agent 辅助编写须按 PR 模板如实披露并遵循 AI 声明合规检查，作者对提交内容负责；
+  - **状态标签与处置**：`cann-cla/yes`、`ci-pipeline-passed`、`lgtm`、`approved`、`Accepted` 等标签不可由作者自行添加；重复 / 无效 / 超限 PR 可被直接关闭或 `/reject`，批量滥用按 CI 门禁治理规范限制权限。
 
 > 注意：若涉及多人合作提交，详见下方扩展资源GitCode工作流详细说明5.2章节
 
