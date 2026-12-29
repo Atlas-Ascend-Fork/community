@@ -490,16 +490,20 @@ repositories:
 
     - path:
       - src/base_comm/resources/hccp/external_depends
+      - src/base_comm/resources/hccp/inc/private/network/ra_rs_opcode.h
+      - src/base_comm/resources/hccp/inc/private/network/hccp_msg.h
       - src/base_comm/resources/hccp/inc/private/network/rdma_lite_common.h
+      - src/base_comm/resources/hccp/common/dl_hal_function.h
+      - src/base_comm/resources/hccp/hccp_service/param.h
       - src/base_comm/resources/hccp/rdma_service/rs_inner.h
       - src/base_comm/resources/hccp/rdma_service/tlv/netco_api.h
       - src/base_comm/resources/hccp/rdma_service/tlv/dl_netco_function.h
-      - src/base_comm/resources/hccp/common/dl_hal_function.h
-      - src/base_comm/resources/hccp/rdma_service/dl_ibverbs_function.h
-      - src/base_comm/resources/hccp/rdma_service/dl_nda_function.h
+      - src/base_comm/resources/hccp/rdma_service/ctx/dl_aubdfx_function.h
       - src/base_comm/resources/hccp/rdma_service/ctx/dl_ccu_function.h
       - src/base_comm/resources/hccp/rdma_service/ctx/dl_net_function.h
       - src/base_comm/resources/hccp/rdma_service/ctx/dl_urma_function.h
+      - src/base_comm/resources/hccp/rdma_service/dl_ibv_extend_function.h
+      - src/base_comm/resources/hccp/rdma_service/dl_ibverbs_function.h
       - src/base_comm/resources/hccp/CMakeLists.txt
       - src/base_comm/resources/hccp/rdma_service/CMakeLists.txt
       - src/base_comm/resources/hccp/rdma_agent/adapter/CMakeLists.txt
