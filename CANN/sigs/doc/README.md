@@ -32,25 +32,11 @@ Committer列表：
 - 李闫珍[@lyz0328](https://gitcode.com/lyz0328), *liyanzhen@huawei.com*
 - 叶成美[@ycm0028](https://gitcode.com/ycm0028), *yechengmei@huawei.com*
 - 朱雪[@ZhuXueDoc](https://gitcode.com/ZhuXueDoc), *zhuxue@huawei.com*
-- 林永添[@linyt_86](https://gitcode.com/linyt_86), *linyongtian@huawei.com*
-- 卢煜坤[@ykl999](https://gitcode.com/ykl999), *luyukun1@huawei.com*
-- 袁江[@yuanjiang_](https://gitcode.com/yuanjiang_), *yuanjiang@huawei.com*
-- 施珍珍[@littleWhite0625](https://gitcode.com/littleWhite0625), *shizhenzhen@huawei.com*
-- 朱梁英[@zhuliangying](https://gitcode.com/zhuliangying), *zhuliangying@huawei.com*
-- 唐豪杰[@tang-haojie](https://gitcode.com/tang-haojie), *tanghaojie1@huawei.com*
-- 张帆[@zhangfan_hanq](https://gitcode.com/zhangfan_hanq), *tonhi.zhangfan@huawei.com*
-- 楼衍廷[@louyanting](https://gitcode.com/louyanting), *louyanting@huawei.com*
-- 吴炜[@ww2811](https://gitcode.com/ww2811), *wuwei77@hisilicon.com*
-- 宋恺[@songkai111](https://gitcode.com/songkai111), *songkai16@huawei.com*
-- 王永光[@wangyongguang](https://gitcode.com/wangyongguang), *wangyongguang1@huawei.com*
-- 刘波[@liubo75](https://gitcode.com/liubo75), *liubo75@huawei.com*
-- 胡碧霞[@crystalhu](https://gitcode.com/crystalhu), *hubixia1@huawei.com*
-- 俞郑中[@Allan_Yu](https://gitcode.com/Allan_Yu), *yuzhengzhong1@huawei.com*
-- 於欣洁[@yu-xinjie62](https://gitcode.com/yu-xinjie62), *yuxinjie1@huawei.com*
-- 蔡雯雯[@caiwenwen](https://gitcode.com/caiwenwen), *caiwenwen6@h-partners.com*
-- 杜慧萍[@gitee-duhuiping](https://gitcode.com/gitee-duhuiping), *duhuiping@h-partners.com*
-- 冯英[@fengying555682](https://gitcode.com/fengying555682), *fengying27@h-partners.com*
 - 杨露[@yanglu-1](https://gitcode.com/yanglu-1), *yanglou1@h-partners.com*
+- 蔡雯雯[@caiwenwen](https://gitcode.com/caiwenwen), *caiwenwen6@h-partners.com*
+- 余旺[@yuwang-](https://gitcode.com/yuwang-), *yuwang11@h-partners.com*
+- 吴瑶[@wuyao51511](https://gitcode.com/wuyao51511), *wuyao61@h-partners.com*
+- 刘静[@liujing987913](https://gitcode.com/liujing987913), *liujing407@h-partners.com*
 
 ### cann-learning-hub
 

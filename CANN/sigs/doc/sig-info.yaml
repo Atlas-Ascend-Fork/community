@@ -17,40 +17,11 @@ repositories:
   - gitcode_id: flyswa
   - gitcode_id: ZhuXueDoc
   - gitcode_id: wdongming
-  - gitcode_id: linyt_86
-  - gitcode_id: ykl999
-  - gitcode_id: yuanjiang_
-  - gitcode_id: littleWhite0625
-  - gitcode_id: tang-haojie
-  - gitcode_id: zhangfan_hanq
-  - gitcode_id: louyanting
-  - gitcode_id: ww2811
-  - gitcode_id: songkai111
-  - gitcode_id: wangyongguang
-  - gitcode_id: liubo75
-  - gitcode_id: crystalhu
-  - gitcode_id: Allan_Yu
-  - gitcode_id: yu-xinjie62
-  - gitcode_id: caiwenwen
-  - gitcode_id: gitee-duhuiping
-  - gitcode_id: fengying555682
-  - gitcode_id: zhuliangying
   - gitcode_id: yanglu-1
-  entry_configs:
-  - path:
-    - "*"
-    committers:
-    - gitcode_id: TianXL
-    - gitcode_id: ai_xin
-    - gitcode_id: lwx1255555
-    - gitcode_id: gitcode-chenjiao
-    - gitcode_id: sophia1213
-    - gitcode_id: munanhw
-    - gitcode_id: lyz0328
-    - gitcode_id: ycm0028
-    - gitcode_id: flyswa
-    - gitcode_id: ZhuXueDoc
-    - gitcode_id: wdongming
+  - gitcode_id: caiwenwen
+  - gitcode_id: yuwang-
+  - gitcode_id: wuyao51511
+  - gitcode_id: liujing987913
 - repo:
   - cann/cann-learning-hub
   committers:
