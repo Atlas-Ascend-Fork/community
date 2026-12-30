@@ -18,7 +18,7 @@ CANN 9.2.1 安全测试报告
 | TM     | Threat Modeling                     | 威胁建模       |
 | LTS    | Long time support                   | 长时间维护     |
 | OS     | Operation System                    | 操作系统       |
-| CVE    | ommon Vulnerabilities and Exposures | 公共漏洞和暴露 |
+| CVE    | Common Vulnerabilities and Exposures | 公共漏洞和暴露 |
 
 
 # 1     安全测试概述
@@ -71,8 +71,8 @@ CANN 9.2.1测试通过。
 
 测试结果：继承9.2.0的结论，版本质量门限状态满足，通过。
 
-| 漏洞总数 | 已修复 | 不涉及 | 纳入SLO | 过点后感知 | 
-|------|-----|-----|-------|-------|
+| 漏洞总数 | 已修复 | 不涉及 | 纳入SLO | 过点后感知 | 待分析 |
+|------|-----|-----|-------|-------|-----|
 | 9804   | 4360  | 4367  | 632    | 0    | 42  |
 
 ## 4.3 安全编译扫描

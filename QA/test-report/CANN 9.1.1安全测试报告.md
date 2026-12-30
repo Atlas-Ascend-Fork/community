@@ -18,7 +18,7 @@ CANN 9.1.1 安全测试报告
 | TM     | Threat Modeling                     | 威胁建模       |
 | LTS    | Long time support                   | 长时间维护     |
 | OS     | Operation System                    | 操作系统       |
-| CVE    | ommon Vulnerabilities and Exposures | 公共漏洞和暴露 |
+| CVE    | Common Vulnerabilities and Exposures | 公共漏洞和暴露 |
 
 
 # 1     安全测试概述
