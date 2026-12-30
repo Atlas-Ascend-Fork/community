@@ -1,0 +1,42 @@
+name: telecom
+description: 电信运营商领域算子库特别兴趣小组，汇聚电信体系自研大模型与算法项目在昇腾 NPU 上使能所需的定制算子，组织开发、自测、评审与社区沉淀。
+mailing_list: telecom@cann.osinfra.cn
+meeting_whiteboard_url: https://etherpad-cann.meeting.osinfra.cn/p/sig-telecom
+
+committers:
+- gitcode_id: weixin_43861914
+  name: 陈文望
+  email: chenww23@chinatelecom.cn
+- gitcode_id: ZzhouY1
+  name: 周易衡
+  email: zhouyh84@chinatelecom.cn
+- gitcode_id: gcw_dssarZCO
+  name: 焦子昂
+  email: jiaozang@chinatelecom.cn
+- gitcode_id: Aurorasadadad
+  name: 王言麟
+  email: wangyl1111@chinatelecom.cn
+- gitcode_id: zaijq00
+  name: 宰金乾
+  email: zaijq@chinatelecom.cn
+- gitcode_id: l1271653627
+  name: 廖博文
+  email: liaobw@chinatelecom.cn
+- gitcode_id: huangyx83
+  name: 黄义翔
+  email: huangyx83@chinatelecom.cn
+- gitcode_id: jianc59399
+  name: 简晟
+  email: jianc@chinatelecom.cn
+- gitcode_id: g_infra
+  name: 甘健良
+  email: ganjl@chinatelecom.cn
+- gitcode_id: yikangLin
+  name: 林奕康
+  email: linyk12@chinatelecom.cn
+- gitcode_id: gcw_MTfP8kBW
+  name: 任佳伟
+  email: renjw3@chinatelecom.cn
+repositories:
+- repo:
+  - cann/telecom-ops-llm

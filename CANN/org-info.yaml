@@ -521,6 +521,28 @@ sigs:
       - gitcode_id: waltzlq
         name: 李强
         email: waltz.liqiang@huawei.com
+
+  - sig_name: telecom
+    maintainers:
+      - gitcode_id: gaoxiangkevin
+        name: 高翔
+        email: gaox15@chinatelecom.cn
+      - gitcode_id: qq_38727803
+        name: 方菲菲
+        email: fangff2@chinatelecom.cn
+      - gitcode_id: yangxianpkyou
+        name: 杨现
+        email: yangxian@chinatelecom.cn
+      - gitcode_id: linjianshu
+        name: 林健树
+        email: linjs9@chinatelecom.cn
+      - gitcode_id: ai_hanpc
+        name: 韩佩聪
+        email: hanpc@chinatelecom.cn
+      - gitcode_id: dodo10
+        name: 袁都佳
+        email: yuandujia1@huawei.com
+
   - sig_name: os-for-cann
     maintainers:
       - gitcode_id: ut002958
