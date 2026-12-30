@@ -13,26 +13,18 @@ on:
 
   pr_comment:
     types: [created]
-    keyword: '^(?:/)?compile$'
+    keyword: '^(?:/)?(?:compile|retest)$'
 
   pull_request_comment:
     types: [created]
-    branches: [ 'master' ]
-    comments: [ '^(?:/)?compile$' ]
+    branches: ['master']
+    comments: ['^(?:/)?(?:compile|retest)$']
 
 env:
   org_name: "cann"
-  repo_name: ${{ atomgit.event.repository.name }}
+  repo_name: ${{ atomgit.event.repository.name || 'community' }}
   pr_id: ${{ atomgit.event.pull_request.number }}
-  TARGET_BRANCH: ${{ atomgit.event.pull_request.base.ref }}
-
-permissions:
-  project: read
-  repository: read
-  id-token: write
-  pr: write
-  note: write
-  action: read
+  TARGET_BRANCH: ${{ atomgit.event.pull_request.base.ref || 'master' }}
 
 stages:
   stage_1:
@@ -44,6 +36,12 @@ stages:
         if: ${{ atomgit.event_name != 'workflow_dispatch' }}
         select: selected_by_default
         runs-on: ["self-hosted", "arch=x64", "spec=small"]
+        permissions:
+          project: read
+          repository: read
+          pr: write
+          note: write
+          action: read
         steps:
           - name: associate-pr-comment
             uses: associate-pr-comment
@@ -67,6 +65,11 @@ stages:
       check_community:
         name: check_community
         runs-on: ["self-hosted", "arch=x64", "spec=small"]
+        permissions:
+          project: read
+          repository: read
+          pr: read
+          action: read
         steps:
           - name: checkout
             uses: checkout
@@ -74,48 +77,36 @@ stages:
               ref: ${{ atomgit.event.pull_request.merge_commit_sha || 'master' }}
               fetch-depth: 0
               allow-unsafe-pr-checkout: true
-          - name: run_check_cann
-            env:
-              GITCODE_TOKEN: ${{ atomgit.token }}
-              GITCODE_NAMESPACE: ${{ env.org_name }}
-              GITCODE_PROJECT: ${{ env.repo_name }}
-              PR_ID: ${{ env.pr_id }}
-            run: |
-              set -euo pipefail
-              python3 -c "import yaml, requests" 2>/dev/null || python3 -m pip install --break-system-packages --quiet requests pyyaml || python3 -m pip install --quiet requests pyyaml
-              TARGET="${TARGET_BRANCH:-master}"
-              git fetch origin "${TARGET}" --depth=1 || true
-              if [ -n "${PR_ID}" ]; then
-                git show "origin/${TARGET}:.gitcode/scripts/check_cann.py" > /tmp/check_cann.py
-                SCRIPT="/tmp/check_cann.py"
-              else
-                SCRIPT=".gitcode/scripts/check_cann.py"
-              fi
-              ARGS=(--root "$PWD" --namespace "${GITCODE_NAMESPACE}" --project "${GITCODE_PROJECT}")
-              if [ -n "${PR_ID}" ]; then
-                ARGS+=(--pr-number "${PR_ID}")
-              fi
-              set +e
-              python3 "${SCRIPT}" "${ARGS[@]}"
-              CHECK_RC=$?
-              set -e
-              if [ -n "${PR_ID}" ] && [ -f result.md ]; then
-                git show "origin/${TARGET}:.gitcode/scripts/add_comment.py" > /tmp/add_comment.py
-                python3 /tmp/add_comment.py \
-                  --owner "${GITCODE_NAMESPACE}" \
-                  --project "${GITCODE_PROJECT}" \
-                  --pr-number "${PR_ID}" \
-                  --base-url "https://api.gitcode.com/api/v5" \
-                  --comment "" \
-                  --comment-file result.md || echo "[WARN] 回写 PR 检查结果评论失败"
-              fi
-              exit "${CHECK_RC}"
+          - name: run_gate_check
+            uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+            with:
+              mode: check
+              profile: cann-public
+              token: ${{ atomgit.token }}
+              namespace: ${{ env.org_name }}
+              project: ${{ env.repo_name }}
+              pr_id: ${{ env.pr_id }}
+              target_branch: ${{ env.TARGET_BRANCH }}
+              run_id: ${{ atomgit.workflow_run_id }}
+              result_output: .gate-result/result.md
+          - name: upload_gate_result
+            if: ${{ always() }}
+            uses: upload-artifact
+            with:
+              name: gate-result
+              path: .gate-result/result.md
 
 post:
   jobs:
     query_pipeline:
       if: ${{ always() && atomgit.event_name != 'workflow_dispatch' }}
       runs-on: ["self-hosted", "arch=x64", "spec=small"]
+      permissions:
+        project: read
+        repository: read
+        pr: write
+        note: write
+        action: read
       steps:
         - name: query_pipeline
           id: query_pipeline
@@ -129,3 +120,20 @@ post:
             pr_number: ${{ env.pr_id }}
             apply_label: 'true'
             trigger_head_sha: ${{ atomgit.event.pull_request.head.sha }}
+        - name: download_gate_result
+          uses: download-artifact
+          continue-on-error: true
+          with:
+            name: gate-result
+            path: /tmp/gate-result
+        - name: comment_check_result
+          uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+          with:
+            mode: comment
+            token: ${{ atomgit.token }}
+            namespace: ${{ env.org_name }}
+            project: ${{ env.repo_name }}
+            pr_id: ${{ env.pr_id }}
+            run_id: ${{ atomgit.workflow_run_id }}
+            check_job_name: check_community
+            result_dir: /tmp/gate-result
