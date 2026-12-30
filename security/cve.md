@@ -27,11 +27,11 @@ CVE ID作为业界最权威的漏洞编号体系，CANN社区漏洞披露时也�
 ![](./figures/cve-2.png)
 
 根据页面指示填写对应项目，并在如下对话框中声明申请CNA的诉求以及明确说明和举证如下信息：
-1. 申请主体，例如XX社区，并附上社区的访问主页链接（https://www.hiascend.com/cann）
-2. 漏洞披露策略（VDP，Vulnerability Disclosure Policy）的链接或正文全文（https://gitcode.com/cann/community/blob/master/security/security.md）
-3. 已建立的漏洞披露渠道链接，或证明（https://digital.hicann.cn/#/vulnerability_notice）
+1. 申请主体，例如XX社区，并附上社区的访问主页链接（[https://www.hiascend.com/cann](https://www.hiascend.com/cann)）
+2. 漏洞披露策略（VDP，Vulnerability Disclosure Policy）的链接或正文全文（[https://gitcode.com/cann/community/blob/master/security/security.md](https://gitcode.com/cann/community/blob/master/security/security.md)）
+3. 已建立的漏洞披露渠道链接，或证明（[https://digital.hicann.cn/#/vulnerability_notice](https://digital.hicann.cn/#/vulnerability_notice)）
 4. 过往已披露的漏洞案例，或申请CVE ID的案例
-5. 安全团队的组织架构、职责要求，以及联络人的联系方式（https://gitcode.com/cann/community/tree/master/CANN/sigs/security）
+5. 安全团队的组织架构、职责要求，以及联络人的联系方式（[https://gitcode.com/cann/community/tree/master/CANN/sigs/security](https://gitcode.com/cann/community/tree/master/CANN/sigs/security)）
 
 以上在表单中可以粗略提供，提交后，MITRE会对比资质要求补充、举证等，提供完整材料后，审核周期约需4~6周。
 
@@ -76,6 +76,7 @@ MITRE审核通过后，需要在线完成课程学习与实践案例的演练：
 ## 6 指导书修改记录
 | 版本 | 拟制/修订责任人 | 拟制/修订日期 | 修订内容及理由 | 
 |------|----------------|--------------|----------------|
-| V1.0 |        汤浩然       | 2026-3-20   | 1、首稿        |        |
+| V1.0 |        汤浩然       | 2026-3-20   | 1、首稿        |
 | V1.1 |        刘杰峰        | 2026-4-8   | 正文描述适配CANN社区修订        |
+| V1.2 |        xjt6        | 2026-12-24 | 修复第 4 节参考链接被中文括号截断及修订记录表多余空列问题 |
 
