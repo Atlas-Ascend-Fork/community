@@ -54,7 +54,7 @@ stages:
               owner: ${{ env.org_name }}
               repo: ${{ env.repo_name }}
               pr_number: ${{ env.pr_id }}
-              token: ${{ secrets.GIT_TOKEN || atomgit.token }}
+              token: ${{ atomgit.token }}
               apply_label: 'true'
               run_url: https://gitcode.com/${{ env.org_name }}/${{ env.repo_name }}/actions/runs/${{ atomgit.workflow_run_id }}
               actor: ${{ atomgit.actor }}
@@ -76,7 +76,7 @@ stages:
               allow-unsafe-pr-checkout: true
           - name: run_check_cann
             env:
-              GITCODE_TOKEN: ${{ secrets.GIT_TOKEN || atomgit.token }}
+              GITCODE_TOKEN: ${{ atomgit.token }}
               GITCODE_NAMESPACE: ${{ env.org_name }}
               GITCODE_PROJECT: ${{ env.repo_name }}
               PR_ID: ${{ env.pr_id }}
@@ -125,7 +125,7 @@ post:
             owner: ${{ env.org_name }}
             repo: ${{ env.repo_name }}
             run_id: ${{ atomgit.workflow_run_id }}
-            token: ${{ secrets.GIT_TOKEN || atomgit.token }}
+            token: ${{ atomgit.token }}
             pr_number: ${{ env.pr_id }}
             apply_label: 'true'
             trigger_head_sha: ${{ atomgit.event.pull_request.head.sha }}
