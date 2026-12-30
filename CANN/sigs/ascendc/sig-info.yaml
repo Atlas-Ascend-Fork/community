@@ -16,7 +16,6 @@ repositories:
   - gitcode_id: yangbinhua
   - gitcode_id: XuebinYang
   - gitcode_id: sjtulxh
-  - gitcode_id: chenyiyuan
   - gitcode_id: dengjing_aoe
   - gitcode_id: YeZZzzz1
   - gitcode_id: DragonBornHD84
@@ -25,7 +24,6 @@ repositories:
   - gitcode_id: kong0808
   - gitcode_id: jiangxinyu3
   - gitcode_id: wulinyu
-  - gitcode_id: yukangchen
   - gitcode_id: zengjuan
   - gitcode_id: hyolee
   - gitcode_id: hujiawen_kaven
@@ -116,12 +114,10 @@ repositories:
   - path:
     - impl/aicpu_api
     committers:
-    - gitcode_id: chenyiyuan
     - gitcode_id: wuyang_hw
   - path:
     - impl/basic_api
     committers:
-    - gitcode_id: chenyiyuan
     - gitcode_id: wuyang_hw
     - gitcode_id: hujiawen_kaven
     - gitcode_id: chentianyu19
@@ -182,10 +178,8 @@ repositories:
   - gitcode_id: houyuyang
   - gitcode_id: XuebinYang
   - gitcode_id: sjtulxh
-  - gitcode_id: chenyiyuan
   - gitcode_id: zhanghao_0689
   - gitcode_id: wuyang_hw
-  - gitcode_id: yukangchen
   - gitcode_id: zengjuan
   - gitcode_id: wulinyu
   - gitcode_id: Lycheeeee
@@ -218,9 +212,7 @@ repositories:
   - gitcode_id: xiaoting624
   - gitcode_id: bianque
   - gitcode_id: houyuyang
-  - gitcode_id: mlidongfeng
   - gitcode_id: qin437231
-  - gitcode_id: yanqingshang
   entry_configs:
   - path:
     - cmake
@@ -238,14 +230,11 @@ repositories:
     - gitcode_id: xiaoting624
     - gitcode_id: changxianyu
     - gitcode_id: zhanghao_0689
-    - gitcode_id: mlidongfeng
-    - gitcode_id: yanqingshang
     - gitcode_id: munanhw
     - gitcode_id: flyswa
   - path:
     - include
     committers:
-    - gitcode_id: mlidongfeng
     - gitcode_id: zhanghao_0689
   - path:
     - src
@@ -256,7 +245,6 @@ repositories:
     - gitcode_id: qin437231
     - gitcode_id: xiaoting624
     - gitcode_id: suqwe
-    - gitcode_id: yanqingshang
     - gitcode_id: houyuyang
     - gitcode_id: jiangxinyu3
     - gitcode_id: YeZZzzz1
@@ -271,7 +259,6 @@ repositories:
     - gitcode_id: qin437231
     - gitcode_id: xiaoting624
     - gitcode_id: suqwe
-    - gitcode_id: yanqingshang
     - gitcode_id: houyuyang
     - gitcode_id: jiangxinyu3
     - gitcode_id: YeZZzzz1
@@ -286,7 +273,6 @@ repositories:
     - gitcode_id: qin437231
     - gitcode_id: xiaoting624
     - gitcode_id: suqwe
-    - gitcode_id: yanqingshang
     - gitcode_id: houyuyang
     - gitcode_id: jiangxinyu3
     - gitcode_id: YeZZzzz1
@@ -308,7 +294,6 @@ repositories:
   - gitcode_id: kong0808
   - gitcode_id: hyyisasleep
   - gitcode_id: gehaoxuan
-  - gitcode_id: li_zeran
   - gitcode_id: vla5924
   - gitcode_id: vladimirlaz
   - gitcode_id: hyolee

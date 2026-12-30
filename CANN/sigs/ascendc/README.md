@@ -21,18 +21,14 @@ Ascend C总体逻辑架构图如下所示：
   - #### Committer 列表：
     - 吴兆麟[@wuzhaolin](https://gitcode.com/wuzhaolin), *wuzhaolin@huawei.com*
     - 田宏民[@horming](https://gitcode.com/horming), *tianhongmin@huawei.com*
-    - 李东锋[@mlidongfeng](https://gitcode.com/mlidongfeng), *lidongfeng@huawei.com*
     - 石楠翔[@shi_nanxiang](https://gitcode.com/shi_nanxiang), *shinanxiang@huawei.com*
     - 吴洋[@wuyang_hw](https://gitcode.com/wuyang_hw), *wuyang74@hisilicon.com*
     - 杨厚玉[@houyuyang](https://gitcode.com/houyuyang), *yanghouyu@huawei.com*
-    - 陈一源[@chenyiyuan](https://gitcode.com/chenyiyuan), *chenyiyuan5@huawei.com*
     - 张浩[@zhanghao_0689](https://gitcode.com/zhanghao_0689), *zhanghao152@huawei.com*
     - 邓静[@dengjing_aoe](https://gitcode.com/dengjing_aoe), *dengjing20@hisilicon.com*
     - 叶珍妮[@YeZZzzz1](https://gitcode.com/YeZZzzz1), *yezhenni1@huawei.com*
     - 黄铎[@DragonBornHD84](https://gitcode.com/DragonBornHD84), *huangduo4@hisilicon.com*
-    - 钱鑫海[@bluesky901](https://gitcode.com/bluesky901), *qianxinhai@huawei.com*
     - 吴林玉[@wulinyu](https://gitcode.com/wulinyu), *wulinyu4@huawei.com*
-    - 傅珺[@fujun19](https://gitcode.com/fujun19), *fujun19@hisilicon.com*
     - 艾鑫[@ai_xin](https://gitcode.com/ai_xin), *aixin2@hisilicon.com*
     - 李俊文[@Lycheeeee](https://gitcode.com/Lycheeeee), *lijunwen13@hisilicon.com*
     - 娄雨璇[@louyuxuan](https://gitcode.com/louyuxuan), *louyuxuan@huawei.com*
@@ -44,8 +40,6 @@ Ascend C总体逻辑架构图如下所示：
   - #### 简介：Ascend C调试调优工具仓，主要包括CPU/NPU孪生调试
   - #### Committer 列表：
     - 诸葛洵[@xun_zhuge](https://gitcode.com/xun_zhuge), *zhugexun@hisilicon.com*
-    - 王凯[@kevin365](https://gitcode.com/kevin365), *wangkai86@huawei.com*
-    - 杨滨华[@yangbinhua](https://gitcode.com/yangbinhua), *yangbinhua1@huawei.com*
     - 杨学斌[@XuebinYang](https://gitcode.com/XuebinYang), *yangxuebin6@hisilicon.com*
     - 廖晓辉[@sjtulxh](https://gitcode.com/sjtulxh), *liaoxiaohui3@hisilicon.com*
     - 王筱治[@wangxiaozhi](https://gitcode.com/wangxiaozhi), *wangxiaozhi2@huawei.com*
@@ -60,14 +54,12 @@ Ascend C总体逻辑架构图如下所示：
     - 武震卿[@wuzhenqing](https://gitcode.com/wuzhenqing), *wuzhenqing@stu.hit.edu.cn*
     - 苏建加[@suqwe](https://gitcode.com/suqwe), *sujianjia@huawei.com*
     - 孔琼卓[@kong0808](https://gitcode.com/kong0808), *kongqiongzhuo@huawei.com*
-    - 姜新誉[@jiangxinyu3](https://gitcode.com/jiangxinyu3), *jiangxinyu3@hisilicon.com*
 
 - ### ATVC：https://gitcode.com/cann/atvc
   - #### 简介：Ascend C提供Vector算子模板库，助力用户快速实现Vector类算子开发。
   - #### Committer 列表：
     - 吴林玉[@wulinyu](https://gitcode.com/wulinyu), *wulinyu4@huawei.com*
     - 王筱治[@wangxiaozhi](https://gitcode.com/wangxiaozhi), *wangxiaozhi2@huawei.com*
-    - 朱梁英[@zhuliangying](https://gitcode.com/zhuliangying), *zhuliangying@huawei.com*
     - 傅珺[@fujun19](https://gitcode.com/fujun19), *fujun19@hisilicon.com*
 
 - ### AscVscode：https://gitcode.com/cann/asc-vscode
@@ -75,7 +67,7 @@ Ascend C总体逻辑架构图如下所示：
   - #### Committer 列表：
     - 马立虎[@mlh0101](https://gitcode.com/mlh0101), *malihu@huawei.com*
     - 汪凯[@wk0911](https://gitcode.com/wk0911), *wangkai134@huawei.com*
-    - Niktin Anatoly[@nikitinas](https://gitcode.com/zhuliangying), *nikitin.anatoly1@huawei.com*
+    - Niktin Anatoly[@nikitinas](https://gitcode.com/nikitinas), *nikitin.anatoly1@huawei.com*
     - 柏恒[@bai_heng](https://gitcode.com/bai_heng), *baiheng5@huawei.com*
 
 - ### ascend-rust：https://gitcode.com/cann/ascend-rust
