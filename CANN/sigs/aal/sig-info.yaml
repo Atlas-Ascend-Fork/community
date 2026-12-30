@@ -67,6 +67,7 @@ repositories:
   - gitcode_id: QK_25415
   - gitcode_id: vallenChen
   - gitcode_id: gcw_CfilvwB1
+  - gitcode_id: knightgd
 - repo:
   - cann/ops-fft
   committers:
@@ -96,6 +97,7 @@ repositories:
   - gitcode_id: QK_25415
   - gitcode_id: gcw_CfilvwB1
   - gitcode_id: zhoushaowen69
+  - gitcode_id: knightgd
 - repo:
   - cann/mp-ops-opt
   committers:
