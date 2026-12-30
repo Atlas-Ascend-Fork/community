@@ -15,6 +15,18 @@ Ascend C总体逻辑架构图如下所示：
 - 黄金华[@ascendhjh](https://gitcode.com/ascendhjh), *huangjinhua3@huawei.com*
 - 诸葛洵[@xun_zhuge](https://gitcode.com/xun_zhuge), *zhugexun@hisilicon.com*
 
+# CANN 领域编程语言专家委员会
+- 吴咏炜
+- 李沐南
+- 王博
+- 冯新宇
+- 许鹏
+- 周恩
+- 屠嘉晋
+- 沈敏
+- 顾宝成
+- 黄金华
+
 # 仓库清单
 - ### AscDevKit: https://gitcode.com/cann/asc-devkit
   - #### 简介：Ascend C算子编程语言核心仓，提供语言扩展层C API和C++类库，支持异构编译和<<<>>>直调，实现芯片完备编程能力，实现极致性能开发
@@ -87,6 +99,7 @@ Ascend C总体逻辑架构图如下所示：
 
 - [Ascend C Development Roadmap (2026 Q2)](https://gitcode.com/cann/asc-devkit/issues/316)；
 - [Ascend C Development Roadmap (2026 Q3)](https://gitcode.com/cann/asc-devkit/issues/938)；
+- [Ascend C Development Roadmap (2026 Q4)](https://gitcode.com/cann/asc-devkit/issues/1801)；
 
 # TOP外部优秀贡献者
   - 苏统华[@sutonghua](https://gitcode.com/sutonghua), *tonghuasu@gmail.com*

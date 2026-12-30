@@ -42,6 +42,7 @@ repositories:
   - gitcode_id: Mexyy
   - gitcode_id: zhangxp1030
   - gitcode_id: A-Liuhao
+  - gitcode_id: ascendhjh
 - repo:
     - cann/cann-ops-competitions
   committers:
