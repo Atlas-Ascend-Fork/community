@@ -22,7 +22,6 @@ repositories:
   - gitcode_id: YeZZzzz1
   - gitcode_id: jiangxinyu3
   - gitcode_id: james88liu
-  - gitcode_id: hyolee
   - gitcode_id: vector5
   - gitcode_id: zhangyunqi
   - gitcode_id: hbhdhd
@@ -95,7 +94,6 @@ repositories:
     - gitcode_id: YeZZzzz1
     - gitcode_id: lishaoxun
     - gitcode_id: james88liu
-    - gitcode_id: hyolee
     - gitcode_id: zhangyunqi
   - path:
     - src/host/transport

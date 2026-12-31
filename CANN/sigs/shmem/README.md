@@ -29,7 +29,6 @@ shmem SIG 致力于面向昇腾AI集群的分布式共享内存编程库的设�
 - 叶珍妮[@YeZZzzz1](https://gitcode.com/YeZZzzz1), *yezhenni1@huawei.com*
 - 姜新誉[@jiangxinyu3](https://gitcode.com/jiangxinyu3), *jiangxinyu3@hisilicon.com*
 - 刘建星[@james88liu](https://gitcode.com/james88liu), *liujianxing1@huawei.com*
-- 李宏波[@hyolee](https://gitcode.com/hyolee), *lihongbo14@huawei.com*
 - 曹冰洁[@vector5](https://gitcode.com/vector5), *caobingjie@huawei.com*
 - 张耘齐[@zhangyunqi](https://gitcode.com/zhangyunqi), *zhangyunqi5@huawei.com*
 - 卢贤斌[@hbhdhd](https://gitcode.com/hbhdhd), *luxianbin1@huawei.com*
