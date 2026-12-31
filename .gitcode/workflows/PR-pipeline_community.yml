@@ -52,7 +52,7 @@ stages:
               owner: ${{ env.org_name }}
               repo: ${{ env.repo_name }}
               pr_number: ${{ env.pr_id }}
-              token: ${{ atomgit.token }}
+              token: ${{ secrets.GIT_TOKEN }}
               apply_label: 'true'
               run_url: https://gitcode.com/${{ env.org_name }}/${{ env.repo_name }}/actions/runs/${{ atomgit.workflow_run_id }}
               actor: ${{ atomgit.actor }}
@@ -116,7 +116,7 @@ post:
             owner: ${{ env.org_name }}
             repo: ${{ env.repo_name }}
             run_id: ${{ atomgit.workflow_run_id }}
-            token: ${{ atomgit.token }}
+            token: ${{ secrets.GIT_TOKEN }}
             pr_number: ${{ env.pr_id }}
             apply_label: 'true'
             trigger_head_sha: ${{ atomgit.event.pull_request.head.sha }}
@@ -130,7 +130,7 @@ post:
           uses: Ascend/ci-infra/.gitcode/actions/community-gate@aebf54d2d48a25450db7461c93134c4247e6d279
           with:
             mode: comment
-            token: ${{ atomgit.token }}
+            token: ${{ secrets.GIT_TOKEN }}
             namespace: ${{ env.org_name }}
             project: ${{ env.repo_name }}
             pr_id: ${{ env.pr_id }}
