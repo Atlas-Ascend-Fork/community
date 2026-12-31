@@ -78,7 +78,7 @@ stages:
               fetch-depth: 0
               allow-unsafe-pr-checkout: true
           - name: run_gate_check
-            uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+            uses: Ascend/ci-infra/.gitcode/actions/community-gate@aebf54d2d48a25450db7461c93134c4247e6d279
             with:
               mode: check
               profile: cann-public
@@ -127,7 +127,7 @@ post:
             name: gate-result
             path: /tmp/gate-result
         - name: comment_check_result
-          uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+          uses: Ascend/ci-infra/.gitcode/actions/community-gate@aebf54d2d48a25450db7461c93134c4247e6d279
           with:
             mode: comment
             token: ${{ atomgit.token }}
