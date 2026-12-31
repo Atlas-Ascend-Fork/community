@@ -43,7 +43,6 @@ repositories:
     - gitcode_id: zhangpengpeng8
     - gitcode_id: Reyn52166
     - gitcode_id: yanmingxiang
-    - gitcode_id: zhaozhixuan
     - gitcode_id: houyanbao
     - gitcode_id: WangHuiH
     - gitcode_id: Axiaolei
@@ -60,6 +59,9 @@ repositories:
     - gitcode_id: weiying_101
     - gitcode_id: SongAnyin
     - gitcode_id: wda1991
+    - gitcode_id: xdurainbow
+    - gitcode_id: qleehom
+    - gitcode_id: zhut66
     - gitcode_id: Turing_JasonWen
   - path:
     - include/dfx
@@ -105,7 +107,7 @@ repositories:
   - path:
     - include/external/acl
     committers:
-    - gitcode_id: shikai-1
+    - gitcode_id: tingwood
   - path:
     - src/platform
     - pkg_inc/platform
@@ -115,7 +117,6 @@ repositories:
     - gitcode_id: jason_yuan_ye
     - gitcode_id: liubin1986
     - gitcode_id: gcw_9B2nSsjo
-    - gitcode_id: shikai-1
   - path:
     - src/mmpa
     - tests/ut/mmpa

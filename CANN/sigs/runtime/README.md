@@ -68,7 +68,6 @@ Runtime 是连接算子编译、图执行、调度器、通信库与NPU硬件的
 * 雷欢 [@Reyn52166](https://gitcode.com/Reyn52166), *[leihuan1@huawei.com](mailto:leihuan1@huawei.com)*
 * 晏名香 [@yanmingxiang](https://gitcode.com/yanmingxiang), *[yanmingxiang@huawei.com](mailto:yanmingxiang@huawei.com)*
 * 李伟 [@LiWei79](https://gitcode.com/LiWei79), *[liwei174@huawei.com](mailto:liwei174@huawei.com)*
-* 赵之轩 [@zhaozhixuan](https://gitcode.com/zhaozhixuan), *[zhaozhixuan2@hisilicon.com](mailto:zhaozhixuan2@hisilicon.com)*
 * 王东安 [@wda1991](https://gitcode.com/wda1991), *[wangdongan@hisilicon.com](mailto:wangdongan@hisilicon.com)*
 * 侯延保 [@houyanbao](https://gitcode.com/houyanbao), *[houyanbao@huawei.com](mailto:houyanbao@huawei.com)*
 * 王涛 [@wangtao43](https://gitcode.com/wangtao43), *[wangtao43@huawei.com](mailto:wangtao43@huawei.com)*
@@ -83,7 +82,6 @@ Runtime 是连接算子编译、图执行、调度器、通信库与NPU硬件的
 * 沈勇武 [@huawei_programmer_011](https://gitcode.com/huawei_programmer_011), *[shenyongwu@huawei.com](mailto:shenyongwu@huawei.com)*
 * 周武啸 [@zhou-wuxiao](https://gitcode.com/zhou-wuxiao), *[zhouwuxiao@hisilicon.com](mailto:zhouwuxiao@hisilicon.com)*
 * 张金超 [@alenzhang86](https://gitcode.com/alenzhang86), *[zhangjinchao@huawei.com](mailto:zhangjinchao@huawei.com)*
-* 史凯 [@shikai-1](https://gitcode.com/shikai-1), *[shikai4@huawei.com](mailto:shikai4@huawei.com)*
 * 卢煜坤 [@ykl999](https://gitcode.com/ykl999), *[luyukun1@huawei.com](mailto:luyukun1@huawei.com)*
 * 王璐瑶 [@wangluyao17](https://gitcode.com/wangluyao17), *[wangluyao17@huawei.com](mailto:wangluyao17@huawei.com)*
 * 王宇昕 [@YzQnWyx](https://gitcode.com/YzQnWyx), *[wangyuxin46@huawei.com](mailto:wangyuxin46@huawei.com)*
@@ -96,6 +94,9 @@ Runtime 是连接算子编译、图执行、调度器、通信库与NPU硬件的
 * 袁野 [@jason_yuan_ye](https://gitcode.com/jason_yuan_ye), *[y1825181@163.com](mailto:y1825181@163.com)*
 * 李培杰 [@arthur_morgan_hw](https://gitcode.com/arthur_morgan_hw), *[pjlee@aliyun.com](mailto:pjlee@aliyun.com)*
 * 叶成美 [@ycm0028](https://gitcode.com/ycm0028), *[yechengmei@huawei.com](mailto:yechengmei@huawei.com)*
+* 刘东淼 [@xdurainbow](https://gitcode.com/xdurainbow), *[liudongmiao@huawei.com](mailto:liudongmiao@huawei.com)*
+* 强立宏 [@qleehom](https://gitcode.com/qleehom), *[qianglihong@huawei.com](mailto:qianglihong@huawei.com)*
+* 祝涛 [@zhut66](https://gitcode.com/zhut66), *[zhutao63@huawei.com](mailto:zhutao63@huawei.com)*
 
 **维测功能组件**
 
