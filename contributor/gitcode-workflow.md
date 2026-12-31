@@ -128,11 +128,14 @@ git commit -m "提交说明"
 
 ### 5.2 多人合作提交
 
-若涉及多人合作提交，可以提交代码变更时追加联合作者信息（以下为除自己外添加2个联合作者的示例）：
+若涉及多人合作提交，可以在提交说明末尾追加联合作者信息。多个 `Co-authored-by` 应放在同一个段落中，每位作者占一行，行间不要留空行；否则 Git 的 trailer 解析只会识别末尾的作者信息。以下为除自己外添加 2 个联合作者的示例：
 ```bash
 git add .
-git commit -m "提交说明" -m "Co-authored-by: zhangsan <zhangsan@example.com>" -m "Co-authored-by: lisi <lisi@example.com>"
+git commit -m "提交说明" -m "Co-authored-by: zhangsan <zhangsan@example.com>
+Co-authored-by: lisi <lisi@example.com>"
 ```
+
+第二个 `-m` 的双引号内包含换行，两个作者之间不再分别使用 `-m`。提交后可用 `git log -1 --format=%B | git interpret-trailers --parse` 检查，应能看到两行 `Co-authored-by`。
 
 ### 5.3 增量修改
 
