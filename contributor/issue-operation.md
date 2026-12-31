@@ -45,7 +45,7 @@
 根据您的需求选择相应类型：
 - **Bug-Report**：报告软件缺陷
 - **Documentation**：文档相关改进
-- **Requirement**：新功能需求
+- **Feature Request**：功能需求
 - **Question**：使用问题咨询
 - **安全漏洞**：安全相关问题（需谨慎处理）
 

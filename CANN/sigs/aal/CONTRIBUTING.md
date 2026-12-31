@@ -20,7 +20,7 @@
 
   如果您对本项目中某些算子实现有泛化性增强/性能优化思路，希望着手实现这些优化点，欢迎您对算子进行优化贡献。
 
-  您可以按照[提交Issue/处理Issue任务](https://gitcode.com/cann/community#提交Issue处理Issue任务)指引新建 `Requirement|需求建议` 类Issue对优化点进行说明，并提供您的设计方案，
+  您可以按照[提交Issue/处理Issue任务](https://gitcode.com/cann/community#提交Issue处理Issue任务)指引新建 `Feature Request|功能需求` 类Issue对优化点进行说明，并提供您的设计方案，
   然后在评论框中输入“/assign”或“/assign @yourself”，将该Issue分配给您进行跟踪优化。
 
 ### 贡献新算子
@@ -28,7 +28,7 @@
   如果您有全新的算子希望基于 NPU 进行设计与实现，欢迎在 Issue 中提出您的想法与设计方案。完整的贡献流程如下：
 
   #### 1. 新增 Issue
-  请按照[提交 Issue / 处理 Issue 任务](https://gitcode.com/cann/community#提交Issue处理Issue任务)指引，新建 `Requirement|需求建议` 类 Issue，并在其中说明新增算子的设计方案。
+  请按照[提交 Issue / 处理 Issue 任务](https://gitcode.com/cann/community#提交Issue处理Issue任务)指引，新建 `Feature Request|功能需求` 类 Issue，并在其中说明新增算子的设计方案。
   Issue 需包含以下内容：
 
   - **背景信息**
